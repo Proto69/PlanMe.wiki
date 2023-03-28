@@ -10,4 +10,4 @@
 + **Daniela Kremenska** - creating database, app design, documentation
 + **Emil Petrov** - creating database, mvc architecture, business logic, documentation
 + **Tsvetoslav Angelov** - creating database, NUnit testing, business logic, documentation
-+ **Viliq Georgieva** - NUnit testing, app design, documentation
++ **Viliq Georgieva** - app design, documentation
