@@ -1,5 +1,27 @@
-### Home
-[About](https://github.com/Proto69/PlanMe/wiki#about-the-project)
-# Database
-## [ER diagram](https://github.com/Proto69/PlanMe/wiki/DataBase#planme-er-diagram)
-## [Realtionships](https://github.com/Proto69/PlanMe/wiki/DataBase#database-relationships-descriptions)
+# Overview
+### [Quick start](Quick-start)	 
+
+ [Examples](Examples)	
+
+ [Features](Features)	
+
+# Test Design	
+ [Interfaces](Interfaces)
+
+ [XML specification](XML-specification)	
+
+ [Test_create tool](Test_create-tool)	
+
+# Running a test	
+ [Local test](Local-test)	
+
+ [Remote test](Remote-test)	
+
+ [Pooling tests](Pooling-tests)	
+
+ [Sample rate](Sample-rate)	
+
+# Other	
+ [Analysis and diagnostics](Analysis-and-diagnostics)	
+
+ [Troubleshooting](Troubleshooting)
