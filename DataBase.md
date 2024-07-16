@@ -3,7 +3,7 @@ Used [MySQL Workbench](https://dev.mysql.com/doc/workbench/en/)
 We've done our connection with the database with [MySQL.Data](https://www.nuget.org/packages/MySql.Data/)
 
 ## PlanMe ER diagram
-![](https://cdn.discordapp.com/attachments/907924176004841473/1087813215871844412/image.png)
+![](https://cdn.discordapp.com/attachments/1129143488173330503/1262718787552284723/image.png?ex=66979e03&is=66964c83&hm=7c723dc57839c9c3e73e66a0ad93ad81c1cc66e881f07d6a5f7b8cc4f5e2b078&)
 
 ## Database relationships descriptions
 + ***check_time*** stores last **date**, user has been loged and current phrase **id** for the day.
